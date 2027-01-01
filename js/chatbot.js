@@ -19,15 +19,15 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
             keywords: ['skill', 'skills', 'tech', 'stack'],
-            answer: 'Core skills: Nextflow DSL2 (schema-driven params, strong debugging), containers (Docker/Singularity), GitLab CI/CD + JIRA traceability; Python & R; Slurm; AWS familiarity (S3/EC2 basics).'
+            answer: 'Long-read genome assembly, comparing genomes, and building Nextflow pipelines. Mostly Python, R and Bash, with Docker, Singularity, Slurm and AWS.'
         },
         {
             keywords: ['project', 'projects', 'case study', 'case studies', 'portfolio'],
-            answer: 'Recent work includes a research-use pharmacogenomics workflow (wf-pgx, available upon request), a verification workflow suite, and team support on biopharma QC workflows (wf-vax-qc, wf-plasmid-qc, wf-installation-qualification).'
+            answer: 'He is studying how worms that discard part of their DNA choose where to cut. For that he designed cbmdiscovery, a Nextflow pipeline: github.com/pgonzale60/cbmdiscovery. At Oxford Nanopore he co-developed wf-pgx, a pharmacogenomics workflow.'
         },
         {
             keywords: ['ai', 'llm', 'automation'],
-            answer: 'He prototypes LLM-assisted helpers to speed text-heavy tasks (triage/matching). Practical and ROI-focused; early-stage prototypes.'
+            answer: 'He uses AI coding agents for genome analysis and checks what they produce. In one project, 100 of 180 reported chromosome ends turned out to be artificial.'
         },
         {
             keywords: ['cv', 'resume', 'curriculum'],
@@ -39,11 +39,15 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
             keywords: ['experience', 'background', 'bio', 'about'],
-            answer: 'ONT (Bioinformatician): targeted sequencing workflows with Nextflow and CI. Doctoral Researcher (Sanger/Cambridge): genome & metagenome analysis, workflow development, training; Winter Genomics (Intern): microarrays and DB tooling.'
+            answer: 'Independent researcher since August 2026. Before that, two years at Oxford Nanopore building Nextflow pipelines, and a PhD at Cambridge and the Wellcome Sanger Institute on how nematode chromosomes evolve.'
+        },
+        {
+            keywords: ['availability', 'available', 'hire', 'hiring', 'job', 'role', 'relocate'],
+            answer: 'Pablo is open to research and bioinformatics roles, and happy to relocate. Email: pgonzale60@gmail.com'
         },
         {
             keywords: ['publications', 'papers', 'scholar'],
-            answer: 'Full publications: scholar.google.de/citations?hl=en&user=fzwjLYIAAAAJ&view_op=list_works&sortby=pubdate'
+            answer: 'Full publications: scholar.google.com/citations?user=PN9jm-QAAAAJ'
         }
     ];
 
@@ -81,7 +85,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const findResponse = (message) => {
         const sanitized = message.toLowerCase();
         for (const item of responses) {
-            if (item.keywords.some((keyword) => sanitized.includes(keyword))) {
+            if (item.keywords.some((keyword) => new RegExp(`\\b${keyword}\\b`).test(sanitized))) {
                 return item.answer;
             }
         }
