@@ -84,6 +84,7 @@ header {
 .top-nav {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 14px;
     margin-top: 22px;
 }
@@ -213,6 +214,19 @@ header h1 {
     margin: 0 auto;
     font-size: 1.1rem;
     line-height: 1.8;
+}
+
+.about-content p + p {
+    margin-top: 1rem;
+}
+
+.about-content ul + h3,
+.about-content p + h3 {
+    margin-top: 2rem;
+}
+
+.about-content + .publications-list {
+    margin-top: 20px;
 }
 
 /* Skills Section */

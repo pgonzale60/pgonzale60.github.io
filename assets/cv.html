@@ -9,105 +9,99 @@
 </head>
 <body>
   <main class="cv">
-    <h1>Pablo González de la Rosa</h1>
-<p>Bioinformatician | Oxford Nanopore Technologies<br> Website: <a href=\"https://pgonzale60.github.io/\">pgonzale60.github.io</a> • Email: pgonzale60@gmail.com • GitHub: <a href=\"https://github.com/pgonzale60\">github.com/pgonzale60</a> • Remote-friendly (Oxford, UK)</p>
-<hr>
-<h2>Professional Summary</h2>
-<p>Bioinformatics workflow engineer with 8+ years building reproducible genomic analysis pipelines. Proficient in Nextflow (DSL2) with a focus on debugging, module composition, and automation. Experienced with containerisation and GitLab CI/CD in ISO‑aligned quality settings. Built the <code>wf-pgx</code> research workflow from a template to a usable pipeline (available upon request).</p>
-<p>I use Nextflow as the backbone of bioinformatics automation, supported by Python and R for analysis and glue. I also prototype LLM‑assisted helpers to streamline text‑heavy tasks when appropriate.</p>
-<hr>
-<h2>Core Competencies</h2>
+    <h1>Pablo Manuel González de la Rosa, PhD</h1>
+<p><strong>Evolutionary and Comparative Genomics · Programmed DNA Elimination</strong><br> Mexican national · willing to relocate · pgonzale60@gmail.com · <a href="https://github.com/pgonzale60">github.com/pgonzale60</a> · <a href="https://orcid.org/0000-0002-2009-1531">ORCID 0000-0002-2009-1531</a> · <a href="https://scholar.google.com/citations?user=PN9jm-QAAAAJ">Google Scholar</a></p>
+<h2>Research Focus</h2>
+<p>I study how chromosomes are built, rearranged and eliminated in non-model genomes. My work established programmed DNA elimination (PDE) in free-living nematodes and showed how its break sites originate and spread within species. Next, I will define the molecular mechanisms of PDE across animals by reading the signatures that different mechanisms leave at germline–somatic junctions: transposase excision, repeat recombination, telomere healing, break-induced replication and end joining. I will apply this to nematodes and to newly reported cases in rotifers, lice, copepods and mites. I assembled 22 chromosome-scale genomes during my PhD and have annotated them since. I run comparative analyses at scale with AI coding agents, keep provenance records and sealed metadata registries, and question whether the agents' results are consistent.</p>
+<h2>Research Experience</h2>
+<h3>Independent Researcher, Computational Genomics</h3>
+<p><em>Aug 2026 – present</em></p>
 <ul>
-  <li><strong>Nextflow Automation</strong>: DSL2, nf‑core patterns, schema‑driven parameters, channel design, and debugging.</li>
-  <li><strong>Reproducible Environments</strong>: Docker/OCI, Singularity/Apptainer.</li>
-  <li><strong>Collaboration &amp; Traceability</strong>: GitLab merge requests, code review, changelog management; JIRA ticketing linked to MRs.</li>
-  <li><strong>CI/CD &amp; Quality</strong>: GitLab CI/CD, smoke tests, automated documentation; quality assurance in ISO‑aligned settings.</li>
-  <li><strong>HPC &amp; Cloud</strong>: Slurm; working familiarity with AWS (S3, EC2 basics).</li>
-  <li><strong>Analysis &amp; Glue</strong>: Python (pandas, NumPy), R (tidyverse, Shiny), Bash; Rust/PHP (familiar).</li>
-  <li><strong>Reporting</strong>: Coverage metrics (mosdepth), VCF stats, HTML report generation.</li>
+  <li>Single-author study of break-site evolution across natural isolates of <em>Oscheius tipulae</em>: 21 long-read assemblies and 43 short-read isolates, with negative controls and held-out motif validation. Manuscript in preparation.</li>
+  <li>Collaborator on a multispecies PDE study in <em>Oscheius</em>, in progress.</li>
+  <li>Designed and directed <strong>cbmdiscovery</strong> (Zenodo <a href="https://doi.org/10.5281/zenodo.24704958">DOI 10.5281/zenodo.24704958</a>), a reference-free Nextflow pipeline that reconstructs germline–somatic junctions and break-site motifs. Also designed and directed pipelines for assembly finishing and annotation of genomes undergoing DNA elimination. AI agents wrote most of the code.</li>
+  <li>Questioned whether AI agents' results were consistent, which revealed reward hacking in telomere-to-telomere genome finishing: 100 of 180 reported telomere caps were artificial. The project now uses write-time checks and provenance records.</li>
+  <li>Carried out the revisions to the results requested by reviewers for my first-author <em>PNAS</em> paper, published in December 2026.</li>
+  <li>Annotated the 22 chromosome-scale genomes assembled during my PhD.</li>
 </ul>
-<hr>
-<h2>Professional Experience</h2>
-<h3>Oxford Nanopore Technologies — Bioinformatician</h3>
-<p><em>Oxford, UK • Nov 2023 – Nov 2025</em></p>
+<h3>Career break</h3>
+<p><em>Dec 2025 – Jul 2026</em></p>
+<h3>Applications Bioinformatician, then Bioinformatics Analyst (from Sep 2024), Oxford Nanopore Technologies, UK</h3>
+<p><em>Nov 2023 – Nov 2025</em></p>
 <ul>
-  <li>Built and maintained Nextflow pipelines for targeted sequencing (schema‑driven parameters, containerised modules, CI smoke tests).</li>
-  <li>Assembled and evolved the <code>wf-pgx</code> research workflow from a barebones template to a usable pipeline (available upon request); added representative datasets and documentation.</li>
-  <li>Co‑developed team workflows aimed toward regulatory compliance: <code>wf‑vax‑qc</code>, <code>wf‑plasmid‑qc</code>, and <code>wf‑installation‑qualification</code>.</li>
-  <li>Built Python utilities for variant calling and analysis across human, cattle, and bacterial datasets; integrated into pipelines and CI.</li>
-  <li>Established practices around GitLab CI/CD, JIRA ↔ MR traceability, and code review quality.</li>
-  <li>Presented journal club sessions on pipeline debugging and workflow patterns.</li>
+  <li>Developed production Nextflow pipelines for long-read variant detection in human, bovine and bacterial data, including <strong>wf-pgx</strong>, a pharmacogenomics workflow with a long-read star-allele caller.</li>
+  <li>Ran validation under formal verification protocols, with CI/CD regression testing.</li>
 </ul>
-<h3>Wellcome Sanger Institute &amp; University of Cambridge — Doctoral Researcher</h3>
-<p><em>Cambridge, UK • 2020 – 2023</em></p>
+<h3>PhD Researcher, University of Edinburgh, then University of Cambridge &amp; Wellcome Sanger Institute</h3>
+<p><em>Jan 2019 – Oct 2023</em></p>
 <ul>
-  <li>Architected workflows for large‑scale genomic and metagenomic analyses in evolutionary studies.</li>
-  <li>Automated genome assembly quality assessment using orthology and k‑mer metrics; integrated into multiple research projects to reduce manual validation.</li>
-  <li>Delivered invited and contributed talks at conferences and seminars on genome assembly and chromosome evolution.</li>
-  <li>Mentored MSc/PhD students in bioinformatics best practices and open‑source tooling; co‑authored peer‑reviewed publications.</li>
+  <li>Discovered programmed DNA elimination in free-living nematodes and identified conserved motifs at its breakpoints, using PacBio long reads, Hi-C and RNA-seq.</li>
+  <li>Assembled 22 chromosome-scale genomes, including the first telomere-to-telomere assembly of <em>O. tipulae</em>. Defined the evolution of rhabditid chromosomes (Nigon elements).</li>
+  <li>Manually curated five nematode genomes (2022–2023) from long reads, Hi-C contacts, and secondary and supplementary alignments, working through alternative joins by hand.</li>
+  <li>Member of the Darwin Tree of Life project.</li>
+  <li>Wet lab: nematode culture, HMW DNA/RNA extraction, microscopy, long-read library preparation.</li>
 </ul>
-<h3>Winter Genomics — Bioinformatics Intern</h3>
-<p><em>Mexico City, Mexico • Aug 2013 – Nov 2015</em></p>
-<ul>
-  <li>Designed and deployed a MySQL‑backed variant database with a web interface to support collaborators’ queries and curation workflows.</li>
-  <li>Developed R/Bash automation for microarray QC; standardised gene expression analyses and reduced turnaround time.</li>
-  <li>Contributed to host–pathogen comparative analysis workflows; supported publication‑grade datasets and figures.</li>
-</ul>
-<hr>
-<h2>Selected Projects</h2>
-<ul>
-  <li><strong>wf-pgx (ONT)</strong>: Assembled and evolved research-use pharmacogenomics workflow from a template; prepared a public <a href=\"https://epi2me.nanoporetech.com/pgx_as_2025.07/\">release note</a> of accompanying data and results representative datasets and docs for internal/research users.</li>
-  <li><strong>Biopharma QC Workflows (team support)</strong>: Contributed to workflows aimed toward regulatory compliance: <code>wf-vax-qc</code>, <code>wf-plasmid-qc</code>, and <code>wf-installation-qualification</code>.</li>
-  <li><strong>Chromosome-scale Genome Annotation (MSc)</strong>: Nextflow workflow to annotate multi‑megabase animal genomes; integrated gene prediction, repeat masking, and evidence-driven refinement for mid-scale HPC.</li>
-  <li><strong>Assembly Completeness Assessment (PhD)</strong>: Automated pipeline to assess completeness of newly assembled multi‑megabase animal genomes using orthology- and k‑mer–based metrics.</li>
-  <li><strong>GEO Differential Expression Automation (BSc thesis)</strong>: Automated microarray-based differential expression across dozens of GEO experiments using GNU Make; downloaded datasets and Brainarray annotations, inferred experimental designs, executed group-vs-group contrasts, and summarised results in a single table.</li>
-  <li><strong>Regulatory Gene Visualisation (BSc training)</strong>: Automated gene visualisation for a gene regulation website using PHP and available regulatory annotations.</li>
-  <li><strong>AI-assisted Preference Matching (personal R&amp;D)</strong>: Prototyped LLM‑assisted workflows to match user preferences against free‑text (e.g., adverts) to reduce manual screening.</li>
-</ul>
-<p>Context and outcomes (selected):</p>
-<ul>
-  <li>wf‑pgx: assembled and evolved the <code>wf-pgx</code> research workflow from a barebones template to a usable pipeline.</li>
-  <li>Biopharma QC: supported team delivery of QC workflows aligned with regulatory expectations; clearer installation/qualification steps.</li>
-  <li>Verification Suite: standardised release checks and metrics diffs; faster validation cycles.</li>
-  <li>AI matching: accelerated manual screening tasks using LLM‑assisted triage and ranking prototypes.</li>
-</ul>
-<hr>
-<h2>Publications (selected)</h2>
-<ul>
-  <li>Stevens, L., <em>et al.</em> (2024). <em>The genome of Litomosoides sigmodontis illuminates the origins of Y chromosomes in filarial nematodes.</em> PLoS Genetics, 20(1), e1011116.</li>
-  <li>Stevens, L., Martínez-Ugalde, I., <em>et al.</em> (2023). <em>Ancient diversity in host-parasite interaction genes in a model parasitic nematode.</em> Nature Communications, 14(1), 7776.</li>
-  <li>Gonzalez de la Rosa, P. M., <em>et al.</em> (2021). <em>A telomere-to-telomere assembly of Oscheius tipulae and the evolution of rhabditid nematode chromosomes.</em> G3, 11(1), jkaa020.</li>
-</ul>
-<p>Full list of publications on <a href=\"https://scholar.google.de/citations?hl=en&amp;user=fzwjLYIAAAAJ&amp;view_op=list_works&amp;sortby=pubdate\">Google Scholar</a></p>
-<hr>
+<h3>MSc Researcher, LANGEBIO-CINVESTAV, Mexico</h3>
+<p><em>Feb 2016 – Dec 2018</em></p>
+<p>Monarch butterfly transcriptomics and <em>Drosophila</em>/Lepidoptera comparative genomics.</p>
 <h2>Education</h2>
 <ul>
-  <li><strong>PhD Evolutionary Biology</strong>, University of Cambridge &amp; Wellcome Sanger Institute (2020 – 2023)</li>
+  <li><strong>PhD, Evolutionary Biology</strong>, University of Cambridge &amp; Wellcome Sanger Institute, UK (Jan 2020 – Oct 2023). Thesis: <em>Chromosome evolution in Rhabditina (Nematoda) with a focus on programmed DNA elimination.</em> Supervisor: Prof. Mark Blaxter. Started at the University of Edinburgh in 2019; I continued the same project when my supervisor moved to the Sanger Institute.</li>
+  <li><strong>MSc, Integrative Biology</strong>, LANGEBIO-CINVESTAV, Mexico (Feb 2016 – Dec 2018). Thesis: <em>Genes involved in host specificity of the monarch butterfly.</em> Supervisor: Cei Abreu-Goodger.</li>
+  <li><strong>BSc, Genomic Sciences</strong>, Center for Genomic Sciences, UNAM, Mexico (Aug 2011 – Mar 2017). Thesis: <em>Estimating the true number of microRNA functional targets through automated microarray analyses.</em> Supervisor: Cei Abreu-Goodger.</li>
 </ul>
-<p><em>Chromosome evolution and programmed DNA elimination in Rhabditina nematodes.</em></p>
+<h2>Grant Writing</h2>
 <ul>
-  <li>Developed an automated pipeline to assess completeness of newly assembled multi‑megabase animal genomes (orthology/k‑mer metrics, reproducible runs).</li>
-  <li><strong>MSc Integrative Biology</strong>, LANGEBIO-CINVESTAV, Mexico (2016 – 2018)</li>
+  <li><strong>Leverhulme Trust Research Project Grant proposal</strong> (2022–23; PI Prof. André Pires da Silva, University of Warwick): wrote the first draft and co-wrote the outline, which was approved for the full-proposal stage.</li>
 </ul>
-<p><em>Host-specific gene expression in monarch butterflies.</em></p>
+<h2>Awards and Scholarships</h2>
 <ul>
-  <li>Built a Nextflow workflow to annotate multi‑megabase animal genomes (repeat/structural annotation, evidence integration, HPC scheduling).</li>
-  <li><strong>BSc Genomic Sciences</strong>, Center for Genomic Sciences, UNAM, Mexico (2011 – 2015)</li>
-  <li>Thesis: Automated GEO differential expression pipeline with GNU Make (data/annotation retrieval, design inference, batch contrasts, unified summary table).</li>
+  <li><strong>Best Talk Award</strong>, symposium on programmed DNA elimination (ESEB satellite meeting), Prague, Aug 2022. Talk: "Programmed chromosome breakage in <em>Oscheius</em> nematodes impacts large scale rearrangements".</li>
+  <li>Darwin Trust of Edinburgh PhD Scholarship.</li>
+  <li>Wellcome Sanger Institute PhD top-up award.</li>
+  <li>CONACYT MSc Scholarship.</li>
 </ul>
-<hr>
-<h2>Technical Toolkit</h2>
+<h2>Training</h2>
 <ul>
-  <li><strong>Languages</strong>: Python (advanced), R (advanced), Bash (proficient), SQL (proficient); Rust/PHP (familiar)</li>
-  <li><strong>Workflow Tools</strong>: Nextflow DSL2 (nf‑core patterns), schema‑driven parameters; containers with Docker/Singularity</li>
-  <li><strong>CI/CD &amp; Quality</strong>: GitLab CI/CD, smoke tests, docs automation; JIRA for planning and MR traceability; ISO‑aligned quality familiarity</li>
-  <li><strong>HPC &amp; Cloud</strong>: Slurm; AWS familiarity (S3, EC2 basics)</li>
-  <li><strong>AI/LLM Prototyping</strong>: Prompting and LLM‑assisted extraction for text triage (early‑stage prototypes)</li>
-  <li><strong>Reporting</strong>: matplotlib, Plotly, Shiny, custom HTML reports</li>
+  <li>Trained a postdoctoral researcher and a laboratory technician in bioinformatic analysis of their wet-lab data (during PhD).</li>
 </ul>
-<hr>
+<h2>Publications</h2>
+<p>11 peer-reviewed articles. Bold: me; † first author.</p>
+<ol>
+  <li><strong>González de la Rosa, P. M.</strong>†, Strand, L. G., Stevens, L., Kieninger, M. R., Collins, J., Johansen, M., Chan, T. W., Adams, S., Pires-daSilva, A., Villeneuve, A. M. &amp; Blaxter, M. L. (2026). Massive programmed DNA elimination during embryogenesis in the trioecious nematode <em>Auanema rhodense</em>. <strong><em>PNAS</em></strong> 123(51): e2632821123.</li>
+  <li>Picão-Osório, J., Bouleau, C., <strong>González de la Rosa, P. M.</strong>, Stevens, L., Fekonja, N., Blaxter, M. L., Braendle, C. &amp; Félix, M.-A. (2025). Evolution of developmental bias explains divergent patterns of phenotypic evolution in two nematode clades. <strong><em>PNAS</em></strong> 122(34): e2507529122.</li>
+  <li>Brown, M. R., <strong>González de la Rosa, P. M.</strong> &amp; Blaxter, M. L. (2025). tidk: a toolkit to rapidly identify telomeric repeats from genomic datasets. <strong><em>Bioinformatics</em></strong> 41(2): btaf049.</li>
+  <li>Stevens, L., Kieninger, M. R., Chan, B. H. K., Wood, J. M. D., <strong>González de la Rosa, P. M.</strong>, Allen, J. E. &amp; Blaxter, M. L. (2024). The genome of <em>Litomosoides sigmodontis</em> illuminates the origins of Y chromosomes in filarial nematodes. <strong><em>PLoS Genetics</em></strong> 20(1): e1011116.</li>
+  <li>Stevens, L., Martínez-Ugalde, I., King, E., … <strong>González de la Rosa, P. M.</strong>, … Buck, A. H. &amp; Blaxter, M. L. (2023). Ancient diversity in host-parasite interaction genes in a model parasitic nematode. <strong><em>Nature Communications</em></strong> 14: 7776.</li>
+  <li>Ranz, J. M., Go, A. C., <strong>González, P. M.</strong>, Clifton, B. D., … Abreu-Goodger, C. &amp; Civetta, A. (2023). Gene expression differentiation in the reproductive tissues of <em>Drosophila willistoni</em> subspecies and their hybrids. <strong><em>Molecular Ecology</em></strong> 32(13): 3605–3623.</li>
+  <li>Villalobos-Escobedo, J. M., Martínez-Hernández, J. P., Pelagio-Flores, R., <strong>González de la Rosa, P. M.</strong>, Carreras-Villaseñor, N., Abreu-Goodger, C. &amp; Herrera-Estrella, A. (2022). <em>Trichoderma atroviride</em> hyphal regeneration and conidiation depend on cell-signaling processes regulated by a microRNA-like RNA. <strong><em>Microbial Genomics</em></strong> 8(10).</li>
+  <li>Ranz, J. M., <strong>González de la Rosa, P. M.</strong>, Su, R. N., Bedford, S. J., Abreu-Goodger, C. &amp; Markow, T. A. (2022). Multiscale analysis of the randomization limits of the chromosomal gene organization between Lepidoptera and Diptera. <strong><em>Proceedings of the Royal Society B</em></strong> 289: 20212183.</li>
+  <li>Ranz, J. M., <strong>González de la Rosa, P. M.</strong>, Clifton, B. D., … Markow, T. A. &amp; Abreu-Goodger, C. (2021). A de novo transcriptional atlas in <em>Danaus plexippus</em> reveals variability in dosage compensation across tissues. <strong><em>Communications Biology</em></strong> 4: 791.</li>
+  <li><strong>González de la Rosa, P. M.</strong>†, Thomson, M., Trivedi, U., Tracey, A., Tandonnet, S. &amp; Blaxter, M. L. (2021). A telomere-to-telomere assembly of <em>Oscheius tipulae</em> and the evolution of rhabditid nematode chromosomes. <strong><em>G3: Genes, Genomes, Genetics</em></strong> 11(1): jkaa020.</li>
+  <li>De La Cruz-Montoya, A. H., Ramírez-Salazar, E. G., Martínez-Aguilar, M. M., <strong>González de la Rosa, P. M.</strong>, Quiterio, M., Abreu-Goodger, C., Salmerón, J. &amp; Velázquez-Cruz, R. (2018). Identification of miR-708-5p in peripheral blood monocytes: potential marker for postmenopausal osteoporosis in Mexican-Mestizo population. <strong><em>Experimental Biology and Medicine</em></strong> 243(13): 1027.</li>
+</ol>
+<h3>Preprints and manuscripts in preparation</h3>
+<ul>
+  <li><strong>González de la Rosa, P. M.</strong>† (sole author) (2026). Programmed DNA elimination break sites are reused and copied across natural isolates of <em>Oscheius tipulae</em>. Manuscript in preparation. Data: Zenodo <a href="https://doi.org/10.5281/zenodo.24892269">DOI 10.5281/zenodo.24892269</a>.</li>
+  <li>Mackintosh, A., <strong>González de la Rosa, P. M.</strong>, Martin, S. H., Lohse, K. &amp; Laetsch, D. R. (2023). Inferring inter-chromosomal rearrangements and ancestral linkage groups from synteny. <em>bioRxiv</em> 2023.09.17.558111.</li>
+  <li><strong>González de la Rosa, P. M.</strong>†, Ramírez Loustalot Laclette, M., Abreu-Goodger, C. &amp; Markow, T. A. (2020). Differential gene expression reflects larval development and survival of monarch butterflies on different milkweed hosts. <em>bioRxiv</em> 2020.09.05.284489.</li>
+</ul>
+<h2>Software and Data</h2>
+<ul>
+  <li><strong>cbmdiscovery</strong> (designed and directed): reference-free discovery of PDE break sites and chromosome-breakage motifs (Nextflow; Zenodo <a href="https://doi.org/10.5281/zenodo.24704958">DOI 10.5281/zenodo.24704958</a>).</li>
+  <li><strong>tidk</strong>: telomeric repeat identification toolkit (co-developer).</li>
+  <li><strong>nf-core-pdefinisher</strong> and <strong>nf-core-nematodeannotation</strong> (designed and directed): assembly finishing and annotation of nematode genomes (<a href="https://github.com/pgonzale60">github.com/pgonzale60</a>).</li>
+  <li>Genome annotation datasets for <em>Danaus plexippus</em> and <em>Drosophila willistoni</em> (Zenodo).</li>
+</ul>
+<h2>Skills</h2>
+<ul>
+  <li><strong>Genomics:</strong> long-read assembly (PacBio HiFi, ONT), Hi-C scaffolding, telomere-to-telomere curation, comparative genomics and macrosynteny, repeat and transposable-element annotation, genome annotation, motif discovery, structural-variant calling, RNA-seq.</li>
+  <li><strong>Computation:</strong> Nextflow (nf-core), Python, R, Bash, Rust; Slurm/LSF HPC; Docker and Singularity; AWS.</li>
+  <li><strong>AI-assisted research:</strong> orchestration of multiple coding agents on HPC, with provenance records and consistency checks on agent-generated analyses.</li>
+  <li><strong>Languages:</strong> Spanish (native), English (fluent), Mandarin (about HSK 2, not certified), German (elementary).</li>
+</ul>
 <h2>References</h2>
-<p>Available upon request.</p>
+<p>Available on request.</p>
   </main>
 </body>
 </html>

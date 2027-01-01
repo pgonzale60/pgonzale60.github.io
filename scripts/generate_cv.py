@@ -6,7 +6,9 @@ Supported Markdown features for this CV:
 - Headings: #, ##, ###
 - Horizontal rule: --- on its own line
 - Unordered lists: lines starting with "- "
+- Ordered lists: lines starting with "1. "
 - Bold: **text**
+- Bold italic: ***text***
 - Italic: *text*
 - Manual line breaks: two spaces at end of line become <br>
 
@@ -35,8 +37,10 @@ def md_inline_format(text: str) -> str:
     text = re.sub(r"\s{2,}$", "<br>", text)
 
     # Markdown links [text](url)
-    text = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r"<a href=\"\2\">\1</a>", text)
+    text = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r'<a href="\2">\1</a>', text)
 
+    # Bold italic ***...***
+    text = re.sub(r"\*\*\*(.+?)\*\*\*", r"<strong><em>\1</em></strong>", text)
     # Bold **...**
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     # Italic *...* (avoid matching bold which is already replaced)
@@ -51,7 +55,7 @@ def md_inline_format(text: str) -> str:
 def md_to_html(md: str) -> str:
     lines = md.splitlines()
     html_lines: list[str] = []
-    in_list = False
+    list_tag = ""  # "ul" or "ol" while a list is open
     para_buf: list[str] = []
 
     def flush_paragraph():
@@ -64,10 +68,10 @@ def md_to_html(md: str) -> str:
         para_buf = []
 
     def close_list():
-        nonlocal in_list
-        if in_list:
-            html_lines.append("</ul>")
-            in_list = False
+        nonlocal list_tag
+        if list_tag:
+            html_lines.append(f"</{list_tag}>")
+            list_tag = ""
 
     in_code_block = False
     code_buf: list[str] = []
@@ -114,14 +118,16 @@ def md_to_html(md: str) -> str:
             html_lines.append(f"<h{level}>{content}</h{level}>")
             continue
 
-        # Unordered list item
-        m = re.match(r"^\s*-\s+(.*)$", line)
+        # List item
+        m = re.match(r"^\s*(-|\d+\.)\s+(.*)$", line)
         if m:
             flush_paragraph()
-            if not in_list:
-                html_lines.append("<ul>")
-                in_list = True
-            content = md_inline_format(m.group(1).strip())
+            tag = "ul" if m.group(1) == "-" else "ol"
+            if list_tag != tag:
+                close_list()
+                html_lines.append(f"<{tag}>")
+                list_tag = tag
+            content = md_inline_format(m.group(2).strip())
             html_lines.append(f"  <li>{content}</li>")
             continue
 
